@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/json-filter-app/static/css/main.11fb2ba2.css",
+    "main.js": "/json-filter-app/static/js/main.befa957b.js",
+    "index.html": "/json-filter-app/index.html",
+    "main.11fb2ba2.css.map": "/json-filter-app/static/css/main.11fb2ba2.css.map",
+    "main.befa957b.js.map": "/json-filter-app/static/js/main.befa957b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.11fb2ba2.css",
+    "static/js/main.befa957b.js"
+  ]
+}

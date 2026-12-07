@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/json-filter-app",
+  "branch": "main",
+  "title": "JSON Filter App",
+  "description": "React app that filters a JSON list of records as you type and shows only the matches.",
+  "accent": "#0b7285",
+  "app": "https://sairohitp.github.io/json-filter-app/"
+}
